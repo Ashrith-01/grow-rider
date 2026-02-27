@@ -1,0 +1,20 @@
+# Sample dashboard configuration CSV
+# Use this file with the "Load from CSV" control in the dashboard.
+# Format: key,value
+
+# basic metrics
+deliveries,250
+weather,rainy
+traffic,heavy
+
+# challenges
+challenge1,Complete 20 Deliveries
+challenge2,Maintain 4.7+ Rating
+challenge3,No Late Deliveries Today
+challenge4,Keep 10-Day Streak
+
+# scores (label must match exactly)
+score-Productivity,88
+score-Punctuality,92
+score-Customer Rating,4.5
+score-Earnings,3200
